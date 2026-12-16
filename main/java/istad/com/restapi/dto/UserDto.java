@@ -1,8 +1,10 @@
 package istad.com.restapi.dto;
 
-public record CreateUserDto(
-        String fullName,
-        String password,
-        String username
+import java.util.UUID;
+
+public record UserDto(
+        UUID id,
+        String fullName
+
 ) {
 }
